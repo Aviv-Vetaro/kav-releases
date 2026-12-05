@@ -1,0 +1,25 @@
+{
+  "name": "Kav",
+  "identifier": "il.kav.distribution",
+  "iconURL": "https://raw.githubusercontent.com/Aviv-Vetaro/kav-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "Kav",
+      "bundleIdentifier": "il.kav.app",
+      "developerName": "Aviv-Vetaro",
+      "localizedDescription": "Private build.",
+      "iconURL": "https://raw.githubusercontent.com/Aviv-Vetaro/kav-releases/main/icon.png",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "26",
+          "date": "2026-12-05T07:11:49Z",
+          "downloadURL": "https://raw.githubusercontent.com/Aviv-Vetaro/kav-releases/main/Kav.ipa",
+          "size": 29766565,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
